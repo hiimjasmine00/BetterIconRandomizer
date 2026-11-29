@@ -1,4 +1,7 @@
 # Better Icon Randomizer Changelog
+## v1.5.8 (2026-11-28)
+- Ported to Geometry Dash v2.209 / Geode SDK v6.0.0
+
 ## v1.5.7 (2026-02-18)
 - Fixed keybind support
 

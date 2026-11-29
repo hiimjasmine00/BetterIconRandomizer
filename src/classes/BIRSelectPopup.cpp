@@ -3,11 +3,10 @@
 #include <Geode/binding/GameManager.hpp>
 #include <Geode/binding/GJGarageLayer.hpp>
 #include <Geode/binding/SimplePlayer.hpp>
-#include <Geode/loader/Mod.hpp>
 #include <Geode/utils/random.hpp>
-#include <hiimjustin000.icon_randomizer_api/include/IconRandomizer.hpp>
+#include <hiimjustin000.icon_randomizer_api/IconRandomizer.hpp>
 #define MORE_ICONS_EVENTS
-#include <hiimjustin000.more_icons/include/MoreIcons.hpp>
+#include <hiimjustin000.more_icons/MoreIcons.hpp>
 
 using namespace geode::prelude;
 

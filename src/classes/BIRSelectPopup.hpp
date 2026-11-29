@@ -1,6 +1,6 @@
-#include <Geode/loader/Types.hpp>
+#include <Geode/loader/Mod.hpp>
 #include <Geode/ui/Popup.hpp>
-#include <hiimjustin000.icon_randomizer_api/include/Enums.hpp>
+#include <hiimjustin000.icon_randomizer_api/Enums.hpp>
 
 class BIRSelectPopup : public geode::Popup {
 protected:
